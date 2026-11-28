@@ -32,6 +32,19 @@ Every dropped item becomes a short-fuse hazard. Explosion power scales with item
 
 Back up the world, download either the English (`Explosion_Item_v2_1.21.11_EN.zip`) or Russian (`Explosion_Item_v2_1.21.11_RU.zip`) build, place one ZIP in `<world>/datapacks/`, then run `/reload`.
 
+## In-Game Gallery
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_explosion_item_blast.png" alt="Explosion Item v2 — Live Chain Detonation" width="100%" /><br/><sub>Explosion Item v2 — Live Chain Detonation</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_explosion_item_armed.png" alt="Explosion Item v2 — Armed Valuable Drops" width="100%" /><br/><sub>Explosion Item v2 — Armed Valuable Drops</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_explosion_item_crater.png" alt="Explosion Item v2 — Post-Blast Impact Crater" width="100%" /><br/><sub>Explosion Item v2 — Post-Blast Impact Crater</sub></td>
+    <td></td>
+  </tr>
+</table>
+
 ## Links
 
 - **Modrinth:** https://modrinth.com/datapack/explosion-item

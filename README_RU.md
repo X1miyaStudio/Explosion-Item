@@ -32,6 +32,19 @@
 
 Сделай резервную копию мира, выбери нужную сборку (`Explosion_Item_v2_1.21.11_RU.zip` или `Explosion_Item_v2_1.21.11_EN.zip`), помести один ZIP в `<мир>/datapacks/`, затем выполни `/reload`.
 
+## Галерея скриншотов
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_explosion_item_blast.png" alt="Живая цепная детонация ценного лута" width="100%" /><br/><sub>Живая цепная детонация ценного лута</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_explosion_item_armed.png" alt="Заряженные редкие предметы над кратером" width="100%" /><br/><sub>Заряженные редкие предметы над кратером</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_explosion_item_crater.png" alt="Кратер после взрыва в карьере" width="100%" /><br/><sub>Кратер после взрыва в карьере</sub></td>
+    <td></td>
+  </tr>
+</table>
+
 ## Ссылки
 
 - **Modrinth:** https://modrinth.com/datapack/explosion-item
