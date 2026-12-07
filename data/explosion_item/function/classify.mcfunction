@@ -1,4 +1,7 @@
 tag @s add ei_checked
+execute if score #ei.armed_count ei.timer matches 48.. run return 0
+execute unless data entity @s Thrower if score #ei.armed_count ei.timer matches 24.. run return 0
+scoreboard players add #ei.armed_count ei.timer 1
 tag @s add ei_armed
 scoreboard players set @s ei.timer 0
 scoreboard players set @s ei.fx 0
@@ -82,7 +85,6 @@ execute if data entity @s {Item:{id:"minecraft:diamond_boots"}} run scoreboard p
 execute if data entity @s {Item:{id:"minecraft:ender_eye"}} run scoreboard players set @s ei.power 24
 execute if data entity @s {Item:{id:"minecraft:shulker_shell"}} run scoreboard players set @s ei.power 24
 execute if data entity @s {Item:{id:"minecraft:trial_key"}} run scoreboard players set @s ei.power 24
-execute if data entity @s {Item:{id:"minecraft:ominous_trial_key"}} run scoreboard players set @s ei.power 24
 execute if data entity @s {Item:{id:"minecraft:golden_apple"}} run scoreboard players set @s ei.power 24
 execute if data entity @s {Item:{id:"minecraft:enchanted_book"}} run function explosion_item:classify/magic_tier_4
 
