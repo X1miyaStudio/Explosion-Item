@@ -30,7 +30,9 @@ Every dropped item becomes a short-fuse hazard. Explosion power scales with item
 
 ## Installation
 
-Back up the world, download either the English (`Explosion_Item_v2_1.21.11_EN.zip`) or Russian (`Explosion_Item_v2_1.21.11_RU.zip`) build, place one ZIP in `<world>/datapacks/`, then run `/reload`.
+Back up the world, then choose either:
+- **Datapack (`.zip`):** Place the EN or RU ZIP in `<world>/datapacks/`, then run `/reload`.
+- **Mod (`.jar` — Fabric / NeoForge / Forge / Quilt):** Drop the universal EN or RU JAR into your `mods/` folder.
 
 ## In-Game Gallery
 
@@ -50,4 +52,4 @@ Back up the world, download either the English (`Explosion_Item_v2_1.21.11_EN.zi
 - **Modrinth:** https://modrinth.com/datapack/explosion-item
 - **CurseForge (EN + RU):** https://www.curseforge.com/minecraft/data-packs/explosion-item
 
-Minecraft Java Edition **1.21.11** · Vanilla datapack · Namespace `explosion_item` · All Rights Reserved · X1miyaStudio
+Minecraft Java Edition **1.20.2 – 26.4+** · Vanilla datapack & Universal Mod (Fabric / NeoForge / Forge / Quilt) · Namespace `explosion_item` · All Rights Reserved · X1miyaStudio

@@ -1,13 +1,43 @@
 {
   "pack": {
-    "min_format": [
-      94,
-      1
-    ],
-    "max_format": [
-      94,
-      1
-    ],
-    "description": "X1miyaStudio // Explosion Item v2 for Minecraft 1.21.11"
+    "pack_format": 48,
+    "supported_formats": {
+      "min_inclusive": 18,
+      "max_inclusive": 150
+    },
+    "min_format": 18,
+    "max_format": 150,
+    "description": "§c§lExplosion Item v2 §r§7| §aAll Versions (1.20.2 - 26.3+)"
+  },
+  "overlays": {
+    "entries": [
+      {
+        "formats": {
+          "min_inclusive": 18,
+          "max_inclusive": 40
+        },
+        "min_format": 18,
+        "max_format": 40,
+        "directory": "overlay_1_20_2"
+      },
+      {
+        "formats": {
+          "min_inclusive": 41,
+          "max_inclusive": 47
+        },
+        "min_format": 41,
+        "max_format": 47,
+        "directory": "overlay_1_20_5"
+      },
+      {
+        "formats": {
+          "min_inclusive": 94,
+          "max_inclusive": 150
+        },
+        "min_format": 94,
+        "max_format": 150,
+        "directory": "overlay_1_21_11"
+      }
+    ]
   }
 }

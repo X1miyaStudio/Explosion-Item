@@ -30,7 +30,9 @@
 
 ## Установка
 
-Сделай резервную копию мира, выбери нужную сборку (`Explosion_Item_v2_1.21.11_RU.zip` или `Explosion_Item_v2_1.21.11_EN.zip`), помести один ZIP в `<мир>/datapacks/`, затем выполни `/reload`.
+Сделай резервную копию мира, затем выбери формат:
+- **Датапак (`.zip`):** Помести RU или EN ZIP в `<мир>/datapacks/`, затем выполни `/reload`.
+- **Мод (`.jar` — Fabric / NeoForge / Forge / Quilt):** Помести универсальный RU или EN JAR в папку `mods/`.
 
 ## Галерея скриншотов
 
@@ -50,4 +52,4 @@
 - **Modrinth:** https://modrinth.com/datapack/explosion-item
 - **CurseForge (EN + RU):** https://www.curseforge.com/minecraft/data-packs/explosion-item
 
-Minecraft Java Edition **1.21.11** · Ванильный датапак · Namespace `explosion_item` · All Rights Reserved · X1miyaStudio
+Minecraft Java Edition **1.20.2 – 26.4+** · Ванильный датапак и универсальный мод (Fabric / NeoForge / Forge / Quilt) · Namespace `explosion_item` · All Rights Reserved · X1miyaStudio
