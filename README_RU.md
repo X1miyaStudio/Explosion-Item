@@ -49,7 +49,6 @@
 
 ## Ссылки
 
-- **Modrinth:** https://modrinth.com/datapack/explosion-item
 - **CurseForge (EN + RU):** https://www.curseforge.com/minecraft/data-packs/explosion-item
 
 Minecraft Java Edition **1.20.2 – 26.4+** · Ванильный датапак и универсальный мод (Fabric / NeoForge / Forge / Quilt) · Namespace `explosion_item` · All Rights Reserved · X1miyaStudio
